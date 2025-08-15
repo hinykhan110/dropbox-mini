@@ -125,8 +125,7 @@
                                         placeholder="/filename.ext (optional)" />
                                     <button class="btn btn-success">Upload</button>
                                 </div>
-                                <div class="form-text">If "path" is empty, file will upload to root with original
-                                    filename.</div>
+
                             </form>
                         </div>
                         <div class="mb-3">
@@ -139,8 +138,7 @@
                                 </div>
                             </form>
                             <div class="thumb-toolbar d-flex justify-content-between align-items-center mb-2">
-                                <div class="small text-muted">Double-click folder to open (coming soon)</div>
-                                <div class="small"><span id="gridCount">0</span> items</div>
+
                             </div>
                             <div id="dbxGrid" class="thumb-grid"></div>
                         </div>
@@ -281,7 +279,7 @@
                     $('#gridCount').text('0');
                     tbody.append(
                         `<tr><td colspan="3" class="text-danger">${escapeHtml(res.msg||'Error')}</td></tr>`
-                        );
+                    );
                     return;
                 }
                 const entries = res.data || [];
@@ -313,7 +311,7 @@
                         `${escapeHtml(e.name)}`;
                     tbody.append(
                         `<tr><td>${nameCell}</td><td>${type}</td><td>${escapeHtml(e.path_lower||'')}</td></tr>`
-                        );
+                    );
                 });
 
                 if (entries.length === 0) {

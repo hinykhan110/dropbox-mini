@@ -10,7 +10,7 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Dashboard | Dropbox Mini</title>
+    <title>Dashboard | Dropbox</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
     <style>
     body {
@@ -87,7 +87,7 @@
 <body>
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
         <div class="container-fluid">
-            <a class="navbar-brand" href="#">Dropbox Mini</a>
+            <a class="navbar-brand" href="#">Dropbox</a>
             <div class="d-flex">
                 <span class="navbar-text me-3"><?= htmlspecialchars($logged['name']) ?></span>
                 <a class="btn btn-outline-light btn-sm"
